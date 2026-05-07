@@ -3,7 +3,7 @@ To receive support, report bugs, feature requests, or report bugs, you can:
 * Open an issue on the [GitHub Repository](https://github.com/openomen/openomen/issues)
 * Join the [Discord Server](https://discord.gg/UHQ5cztbUj) for more and better updates!
 
-When you report an issue, please try to always show the output of `openomen info` (*OpenOMEN v3.0.0+*) or at least your **Laptop Model and Linux Distribution**.
+When you report an issue, please try to always show the output of `openomen info` (*OpenOMEN v0.3.0+*) or at least your **Laptop Model and Linux Distribution**.
 
 ## ⁉️ FAQ
 **¿Why is there no source code?**
