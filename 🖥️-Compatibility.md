@@ -18,5 +18,5 @@ Still, most HP OMEN / Victus laptops should work with this tool due to them havi
 OpenOMEN requires **Linux 5.15+** for `Platform Profiles` to work, and has been tested in these distributions:
 
 * CachyOS (Linux 7.0)
-* Ubuntu 24 (Linux 6.18)
+* Ubuntu 22.04 / 24.04 (Linux 6.18)
 * Arch (7.0.10-arch1-1)
