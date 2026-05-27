@@ -19,3 +19,4 @@ OpenOMEN requires **Linux 5.15+** for `Platform Profiles` to work, and has been 
 
 * CachyOS (Linux 7.0)
 * Ubuntu 24 (Linux 6.18)
+* Arch (7.0.10-arch1-1)
