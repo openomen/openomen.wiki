@@ -9,6 +9,7 @@ The list below contains devices that have been tested with the tool and don't sh
 | Victus 16 16-r0xxx   | ✅      | Confirmed working and supported since v0.1 |
 | Victus 15 15-fb0xxx  | ✅      | Confirmed working and supported since v0.1 |
 | HP OMEN X 2S         | ✅      | Confirmed working and supported since v0.1 |
+| HP OMEN 15           | ✅      | Confirmed working and supported since v0.4 |
 | HP OMEN 17           | ✅      | Confirmed working and supported since v0.1 |
 | HP OMEN 16           | ✅      | Confirmed working and supported since v0.1 |
 
